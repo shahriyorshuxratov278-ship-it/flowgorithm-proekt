@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="7-algaritm"/>
+        <attribute name="authors" value="Erkinovv"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-03 04:13:49 "/>
+        <attribute name="created" value="RXJraW5vdnY7REVTS1RPUC1DM0xHR0xJOzIwMjYtMTItMDM7IjA0OjA4OjU1ICI7MzExMw=="/>
+        <attribute name="edited" value="RXJraW5vdnY7REVTS1RPUC1DM0xHR0xJOzIwMjYtMTItMDM7IjA0OjEzOjQ5ICI7MTszMjIw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <output expression="a*b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
